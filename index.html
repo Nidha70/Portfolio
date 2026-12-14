@@ -2,6 +2,102 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Fathima Nidha — Data Analyst portfolio featuring Power BI, Tableau, Excel, SQL and Python projects."><title>Fathima Nidha | Data Analyst</title>
 <style>
 :root{--navy:#10233f;--blue:#2764c5;--cyan:#14b8a6;--ink:#1c2b42;--muted:#607087;--line:#e3eaf2;--bg:#f6f8fc}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg)}a{color:inherit}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{max-width:1140px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:800;letter-spacing:-.03em;color:var(--navy);text-decoration:none;font-size:19px}.links{display:flex;gap:22px;flex-wrap:wrap}.links a{text-decoration:none;font-weight:600;font-size:13px;color:#45566e}.links a:hover{color:var(--blue)}main{overflow:hidden}.hero{background:radial-gradient(circle at 80% 25%,#245c9d 0,transparent 36%),linear-gradient(120deg,#10233f,#193e71);color:#fff}.hero-inner{max-width:1140px;margin:auto;padding:96px 24px 104px;display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center}.eyebrow{color:#7be3d8;text-transform:uppercase;letter-spacing:.17em;font-size:12px;font-weight:800}.hero h1{font-size:clamp(43px,6vw,72px);line-height:1.08;letter-spacing:-.055em;margin:18px 0}.hero h2{font-size:clamp(20px,2.4vw,28px);font-weight:600;color:#8be5e2;margin:0 0 22px}.hero p{max-width:680px;color:#dce7f6;font-size:17px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:750;font-size:14px;background:#55d7ca;color:#0c2840;border:1px solid transparent}.button.secondary{background:transparent;color:white;border-color:#a3b9d1}.button:hover{transform:translateY(-2px)}.hero-art{border:1px solid #ffffff3b;border-radius:26px;background:#ffffff12;padding:26px;box-shadow:0 20px 60px #0002}.mini-title{font-size:12px;color:#bcd5ee}.bars{height:170px;display:flex;gap:13px;align-items:end;margin-top:24px}.bars span{flex:1;border-radius:7px 7px 2px 2px;background:linear-gradient(#61e2d4,#3980cf)}.bars span:nth-child(1){height:40%}.bars span:nth-child(2){height:65%}.bars span:nth-child(3){height:53%}.bars span:nth-child(4){height:85%}.bars span:nth-child(5){height:70%}.bars span:nth-child(6){height:100%}.hero-art strong{display:block;margin-top:15px}.wrap{max-width:1140px;margin:auto;padding:76px 24px}.section-label{text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:800;color:#2676a5}.section-head{font-size:clamp(28px,4vw,38px);letter-spacing:-.04em;margin:8px 0 12px;color:var(--navy)}.lead{max-width:770px;color:var(--muted);margin-bottom:32px}
+  
+/* Skills Acquired Section */
+.skills-section {
+  background: #f0f0fa;
+  padding: 55px 0 65px;
+}
+
+.skills-heading {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.skills-heading h2 {
+  color: #174b9b;
+  font-size: 30px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.skills-heading .heading-line {
+  height: 2px;
+  background: #174b9b;
+  flex: 1;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 38px 25px;
+  max-width: 900px;
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.skill-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #78a9f5, #3479e5);
+  color: white;
+  font-size: 27px;
+  font-weight: 800;
+  box-shadow: 0 5px 12px #3479e533;
+  transition: transform 0.3s ease;
+}
+
+.skill-item:hover .skill-icon {
+  transform: translateY(-5px);
+}
+
+.skill-item span {
+  color: #174b9b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Skills section responsive design */
+@media(max-width:780px) {
+  .skills-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px 15px;
+  }
+}
+
+@media(max-width:520px) {
+  .skills-heading h2 {
+    font-size: 24px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px 12px;
+  }
+
+  .skill-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 23px;
+  }
+
+  .skill-item span {
+    font-size: 12px;
+  }
+}
+
 
 .stats {
   display: grid;
@@ -38,7 +134,26 @@
   font-weight: 500;
   text-transform: uppercase;
 }
-      .about{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}.about p{color:#52637a}.note{border-left:4px solid var(--cyan);padding:20px 24px;background:#eaf8f7;border-radius:0 12px 12px 0}.note strong{display:block;margin-bottom:8px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:white;border:1px solid var(--line);border-radius:15px;padding:24px}.skill h3{font-size:16px;margin:0 0 16px}.tags{display:flex;flex-wrap:wrap;gap:9px}.tag{font-size:13px;background:#edf3fc;color:#23446c;padding:7px 11px;border-radius:7px;font-weight:650}.projects{display:grid;gap:22px}.project{display:grid;grid-template-columns:1.2fr .8fr;overflow:hidden;background:white;border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 25px #14284a0b}.project-button {
+.about{
+        display:grid;
+        grid-template-columns:1.1fr .9fr;
+        gap:44px;
+        align-items:start
+}
+.about p{
+  color:#52637a
+}
+.note{
+  border-left:4px solid var(--cyan);padding:20px 24px;background:#eaf8f7;border-radius:0 12px 12px 0
+}
+.note strong{display:block;margin-bottom:8px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{background:white;border:1px solid var(--line);border-radius:15px;padding:24px}
+.skill h3{font-size:16px;margin:0 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{font-size:13px;background:#edf3fc;color:#23446c;padding:7px 11px;border-radius:7px;font-weight:650}
+.projects{display:grid;gap:22px}.project{display:grid;grid-template-columns:1.2fr .8fr;overflow:hidden;background:white;border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 25px #14284a0b}
+.project-button {
       display: inline-block;
       padding: 12px 24px;
       border: 2px solid var(--blue);
@@ -58,7 +173,34 @@
 
     .project-art {
       font-size: 100px;
-    }.project-body{padding:32px}.project h3{font-size:25px;letter-spacing:-.03em;margin:8px 0;color:var(--navy)}.project p{color:#5b6a7e}.project .tags{margin:20px 0}.project-art{min-height:260px;background:linear-gradient(135deg,#e3f0fc,#c9e7e6);display:flex;align-items:center;justify-content:center;position:relative}.project-art::before{content:'';position:absolute;width:210px;height:145px;background:white;border-radius:14px;box-shadow:0 20px 30px #173d6b20;transform:rotate(-6deg)}.project-art::after{content:'▥  ▂▅▇  ◉';position:relative;font-size:40px;letter-spacing:9px;color:#2774a7}.project:nth-child(2) .project-art{background:linear-gradient(135deg,#eee8ff,#d4e4ff)}.project:nth-child(3) .project-art{background:linear-gradient(135deg,#e4f7ed,#d4edf7)}.project small{font-weight:800;color:#16857d;letter-spacing:.07em;text-transform:uppercase}.experience{display:grid;gap:14px}.job{background:white;border:1px solid var(--line);border-radius:13px;padding:22px 26px}.job-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.job h3{margin:0;color:var(--navy)}.job time{font-size:13px;color:var(--muted)}.job p{margin:8px 0 0;color:#52637a}.contact{background:var(--navy);color:white}.contact .section-head{color:white}.contact p{color:#d5e2f3}.contact-links{display:flex;gap:12px;flex-wrap:wrap}.contact-links a{padding:10px 15px;border:1px solid #7794b3;border-radius:8px;text-decoration:none;font-weight:650}.contact-links a:hover{background:#ffffff1b}footer{background:#0a1b30;color:#aebdd0;text-align:center;padding:22px;font-size:13px}@media(max-width:780px){.hero-inner,.about,.project{grid-template-columns:1fr}.hero-inner{padding:65px 24px 75px}.hero-art{display:none}.skills{grid-template-columns:1fr 1fr}.project-art{min-height:190px;grid-row:1}.stats{margin-top:-20px}.links{gap:10px}.nav{align-items:flex-start;flex-direction:column}}@media(max-width:520px){.stats,.skills{grid-template-columns:1fr}.wrap{padding:55px 20px}.hero h1{font-size:42px}.project-body{padding:24px} }
+    }
+  .project-body{padding:32px}
+  .project h3{font-size:25px;letter-spacing:-.03em;margin:8px 0;color:var(--navy)}
+  .project p{color:#5b6a7e}.project .tags{margin:20px 0}
+  .project-art{min-height:260px;background:linear-gradient(135deg,#e3f0fc,#c9e7e6);display:flex;align-items:center;justify-content:center;position:relative}
+  .project-art::before{content:'';position:absolute;width:210px;height:145px;background:white;border-radius:14px;box-shadow:0 20px 30px #173d6b20;transform:rotate(-6deg)}
+  .project-art::after{content:'▥  ▂▅▇  ◉';position:relative;font-size:40px;letter-spacing:9px;color:#2774a7}
+  .project:nth-child(2) .project-art{background:linear-gradient(135deg,#eee8ff,#d4e4ff)}.project:nth-child(3) 
+  .project-art{background:linear-gradient(135deg,#e4f7ed,#d4edf7)}
+  .project small{font-weight:800;color:#16857d;letter-spacing:.07em;text-transform:uppercase}
+  .experience{display:grid;gap:14px}.job{background:white;border:1px solid var(--line);border-radius:13px;padding:22px 26px}
+  .job-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .job h3{margin:0;color:var(--navy)}
+  .job time{font-size:13px;color:var(--muted)}
+  .job p{margin:8px 0 0;color:#52637a}
+  .contact{background:var(--navy);color:white}
+  .contact .section-head{color:white}
+  .contact p{color:#d5e2f3}
+  .contact-links{display:flex;gap:12px;flex-wrap:wrap}
+  .contact-links a{padding:10px 15px;border:1px solid #7794b3;border-radius:8px;text-decoration:none;font-weight:650}
+  .contact-links a:hover{background:#ffffff1b}footer{background:#0a1b30;color:#aebdd0;text-align:center;padding:22px;font-size:13px}
+  @media(max-width:780px){.hero-inner,.about,.project{grid-template-columns:1fr}
+                          .hero-inner{padding:65px 24px 75px}.hero-art{display:none}
+                          .skills{grid-template-columns:1fr 1fr}
+                          .project-art{min-height:190px;grid-row:1}
+                          .stats{margin-top:-20px}
+                          .links{gap:10px}.
+                          nav{align-items:flex-start;flex-direction:column}}@media(max-width:520px){.stats,.skills{grid-template-columns:1fr}.wrap{padding:55px 20px}.hero h1{font-size:42px}.project-body{padding:24px} }
 </style></head><body>
 <header><nav class="nav" aria-label="Main navigation"><a class="brand" href="#top">Fathima Nidha<span style="color:#14b8a6">.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
 <main id="top"><section class="hero"><div class="hero-inner"><div><div class="eyebrow">York, United Kingdom · Open to data opportunities</div><h1>Fathima Nidha</h1><h2>Data Analyst · SQL · Power BI · Python</h2><p>Computer Science graduate combining analytical reporting skills with hands-on software and database experience. I build clear dashboards, investigate performance trends, and turn data into insights that support better decisions.</p><div class="buttons"><a class="button" href="#projects">Explore my work ↗</a><a class="button secondary" href="Fathima_Nidha_CV.pdf" download>Download CV ↓</a><a class="button secondary" href="https://www.linkedin.com/in/fathima-nidha-2aa226118" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div><div class="hero-art" aria-hidden="true"><div class="mini-title">PERFORMANCE OVERVIEW</div><div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span></div><strong>From data to decisions.</strong><div class="mini-title">Analyse · Visualise · Communicate</div></div></div></section>
@@ -82,7 +224,83 @@
 </div>
 
 <section class="wrap about" id="about"><div><div class="section-label">01 / About</div><h2 class="section-head">Analytical thinking backed by technical experience.</h2><p>I hold a BTech in Computer Science and have practical experience in KPI reporting, data cleaning, dashboard development and database queries. I enjoy exploring why performance changes—not just reporting what happened.</p><p>Across internships in software development, I worked with SQL, PostgreSQL, APIs, application data and cross-functional teams. I bring that technical foundation to business-focused analytics.</p></div><aside class="note"><strong>What I bring</strong>Data validation and reporting · KPI monitoring · SQL analysis · Clear dashboards · Problem-solving · Collaborative delivery</aside></section>
-<section class="wrap" id="skills"><div class="section-label">02 / Toolkit</div><h2 class="section-head">Skills & tools</h2><p class="lead">A practical toolkit for exploring data, producing reliable reports and communicating findings.</p><div class="skills"><div class="skill"><h3>📊 Business intelligence</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">DAX</span><span class="tag">KPI Dashboards</span></div></div><div class="skill"><h3>🔎 Data analysis</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">Pivot Tables</span><span class="tag">Python</span></div></div><div class="skill"><h3>🗄️ Data & engineering</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Data Cleaning</span><span class="tag">Data Validation</span><span class="tag">REST APIs</span></div></div></div></section>
+
+<section class="skills-section" id="skills">
+
+  <div class="wrap">
+
+    <div class="skills-heading">
+      <h2>Skills Acquired</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-item">
+        <div class="skill-icon">X</div>
+        <span>Excel</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">SQL</div>
+        <span>SQL</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">PBI</div>
+        <span>Power BI</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">T</div>
+        <span>Tableau</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">Py</div>
+        <span>Python</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">Pd</div>
+        <span>Pandas</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">NP</div>
+        <span>NumPy</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">M</div>
+        <span>Matplotlib</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">S</div>
+        <span>Seaborn</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">PG</div>
+        <span>PostgreSQL</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">My</div>
+        <span>MySQL</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">DAX</div>
+        <span>DAX</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 <section class="wrap" id="projects"><div class="section-label">03 / Selected work</div><h2 class="section-head">Projects that show how I work</h2><p class="lead">A selection of analytics projects. Detailed case studies, dashboards and repository links can be added as the next step.</p>
   
 <div class="projects">
