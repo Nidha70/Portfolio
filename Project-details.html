@@ -108,23 +108,7 @@ h1 {
 .card strong {
   color: #384458;
 }
-
-@media(max-width:700px) {
-  .container {
-    grid-template-columns: 1fr;
-  }
-
-  .sidebar {
-    flex-direction: row;
-    flex-wrap: wrap;
-  }
-
-  h1 {
-    font-size: 21px;
-  }
- 
-}
-   .card ul {
+ .card ul {
   padding-left: 25px;
   margin-top: 12px;
 }
@@ -143,6 +127,23 @@ h1 {
   color: #384458;
   font-weight: 700;
 }
+
+@media(max-width:700px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+ 
+}
+  
 </style>
 </head>
 
@@ -183,33 +184,44 @@ h1 {
 <script>
 const projects = {
 
-  "supply-chain": {
-    title: "Supply Chain Analysis",
-    date: "Tableau · Operations Analytics",
+ 
+"supply-chain": {
+  title: "Supply Chain Analysis",
+  date: "Tableau · Operations Analytics",
 
-    overview: `
-      The Supply Chain Tableau project turns the cleaned Nova Retailers dataset into interactive dashboards and a story.
+  overview: `
+    <p>
+      The Supply Chain Tableau project turns the cleaned
+      Nova Retailers dataset into interactive dashboards
+      and a story.
+    </p>
 
-<ul>
-    <li>Built dashboard views for business performance and customer-return analysis.</li>
-    <li>Used filters, KPIs, maps, heat maps, line charts, pie charts, bar charts, treemaps, bullet graphs, and highlighted tables.</li>
-    <li>Prepared a Tableau packaged workbook for submission.</li>
-  </ul>
-    `,
+    <ul>
+      <li>Built dashboard views for business performance and customer-return analysis.</li>
+      <li>Used filters, KPIs, maps, heat maps, line charts, pie charts, bar charts, treemaps, bullet graphs and highlighted tables.</li>
+      <li>Prepared a Tableau packaged workbook for submission.</li>
+    </ul>
+  `,
 
-    extended: `
+  extended: `
     <p><strong>Objective:</strong> Build interactive Tableau
     dashboards and a story for supply-chain insights.</p>
 
-    <p><strong>Scope of Work</strong></p>`
+    <p><strong>Scope of Work:</strong></p>
+
     <ul>
-      <li>Created the Nova Retailers Business Summary dashboard with Total Sales, Total Profit, Total Orders, state map, sub-category heat map, trend line chart, category pie chart, packed bubble chart, and regional bar chart.</li>
-      <li>Created the Customer and Returns Summary dashboard with Total Customers, Repeat Purchase Rate, Return Rate, segment profit, return reasons, average order-to-ship days, top profit customers, and most returned products.</li>
-      <li>Configured selected visuals as filters so dashboard users can explore sales, profit, category, region, customer, and return patterns interactively.</li>
+      <li>Created the Nova Retailers Business Summary dashboard with Total Sales, Total Profit, Total Orders, state map, sub-category heat map, trend line chart, category pie chart, packed bubble chart and regional bar chart.</li>
+
+      <li>Created the Customer and Returns Summary dashboard with Total Customers, Repeat Purchase Rate, Return Rate, segment profit, return reasons, average order-to-ship days, top profit customers and most returned products.</li>
+
+      <li>Configured selected visuals as filters so dashboard users can explore sales, profit, category, region, customer and return patterns interactively.</li>
+
       <li>Created a story titled Sales Performance & Customer Insights with both dashboards as story points and meaningful captions, then prepared the Tableau workbook for submission.</li>
     </ul>
-    `
-  },
+  `
+},
+
+  
 
   "credit-card": {
     title: "Credit Card Customer Analysis",
