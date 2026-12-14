@@ -4,21 +4,33 @@
 :root{--navy:#10233f;--blue:#2764c5;--cyan:#14b8a6;--ink:#1c2b42;--muted:#607087;--line:#e3eaf2;--bg:#f6f8fc}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg)}a{color:inherit}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{max-width:1140px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:800;letter-spacing:-.03em;color:var(--navy);text-decoration:none;font-size:19px}.links{display:flex;gap:22px;flex-wrap:wrap}.links a{text-decoration:none;font-weight:600;font-size:13px;color:#45566e}.links a:hover{color:var(--blue)}main{overflow:hidden}.hero{background:radial-gradient(circle at 80% 25%,#245c9d 0,transparent 36%),linear-gradient(120deg,#10233f,#193e71);color:#fff}.hero-inner{max-width:1140px;margin:auto;padding:96px 24px 104px;display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center}.eyebrow{color:#7be3d8;text-transform:uppercase;letter-spacing:.17em;font-size:12px;font-weight:800}.hero h1{font-size:clamp(43px,6vw,72px);line-height:1.08;letter-spacing:-.055em;margin:18px 0}.hero h2{font-size:clamp(20px,2.4vw,28px);font-weight:600;color:#8be5e2;margin:0 0 22px}.hero p{max-width:680px;color:#dce7f6;font-size:17px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:750;font-size:14px;background:#55d7ca;color:#0c2840;border:1px solid transparent}.button.secondary{background:transparent;color:white;border-color:#a3b9d1}.button:hover{transform:translateY(-2px)}.hero-art{border:1px solid #ffffff3b;border-radius:26px;background:#ffffff12;padding:26px;box-shadow:0 20px 60px #0002}.mini-title{font-size:12px;color:#bcd5ee}.bars{height:170px;display:flex;gap:13px;align-items:end;margin-top:24px}.bars span{flex:1;border-radius:7px 7px 2px 2px;background:linear-gradient(#61e2d4,#3980cf)}.bars span:nth-child(1){height:40%}.bars span:nth-child(2){height:65%}.bars span:nth-child(3){height:53%}.bars span:nth-child(4){height:85%}.bars span:nth-child(5){height:70%}.bars span:nth-child(6){height:100%}.hero-art strong{display:block;margin-top:15px}.wrap{max-width:1140px;margin:auto;padding:76px 24px}.section-label{text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:800;color:#2676a5}.section-head{font-size:clamp(28px,4vw,38px);letter-spacing:-.04em;margin:8px 0 12px;color:var(--navy)}.lead{max-width:770px;color:var(--muted);margin-bottom:32px}
   
 /* Skills Acquired Section */
+
+
+
+
+
+
+
+
+
+/* Skills and Toolkit Section */
 .skills-section {
-  background: #f0f0fa;
-  padding: 55px 0 65px;
+  background: linear-gradient(135deg, #f0f3ff, #f8faff);
+  padding: 75px 0 85px;
+  margin-top: 40px;
 }
 
 .skills-heading {
   display: flex;
   align-items: center;
   gap: 22px;
-  margin-bottom: 28px;
+  margin-bottom: 12px;
 }
 
 .skills-heading h2 {
   color: #174b9b;
-  font-size: 30px;
+  font-size: 32px;
+  font-weight: 800;
   margin: 0;
   white-space: nowrap;
 }
@@ -29,33 +41,112 @@
   flex: 1;
 }
 
+.skills-description {
+  color: #66758c;
+  margin: 0 0 38px;
+  font-size: 15px;
+}
+
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 38px 25px;
-  max-width: 900px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .skill-item {
+  min-height: 145px;
+  background: #ffffff;
+  border: 1px solid #e2e9f5;
+  border-radius: 18px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: center;
-  gap: 8px;
+  justify-content: center;
+  gap: 13px;
+  padding: 20px 12px;
+  box-shadow: 0 5px 18px rgba(31, 65, 120, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+              border-color 0.3s ease;
 }
 
+.skill-item:hover {
+  transform: translateY(-7px);
+  border-color: #7ba9ef;
+  box-shadow: 0 12px 28px rgba(39, 100, 197, 0.14);
+}
 
 .skill-icon {
-  width: 70px;
-  height: 70px;
-  border-radius: 17px;
+  width: 65px;
+  height: 65px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(145deg, #78a9f5, #3479e5);
-  box-shadow: 0 5px 12px #3479e533;
-  transition: transform 0.3s ease;
 }
+
+.skill-icon img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.skill-icon .icon-fallback {
+  display: none;
+  width: 55px;
+  height: 55px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #eaf1ff;
+  color: #174b9b;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.skill-item span.skill-name {
+  color: #174b9b;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 55px 0;
+  }
+
+  .skills-heading h2 {
+    font-size: 25px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .skill-item {
+    min-height: 125px;
+    padding: 14px 8px;
+  }
+
+  .skill-icon img {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+@media (max-width: 400px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 
 .skill-icon img {
   width: 45px;
@@ -238,94 +329,119 @@
 <section class="wrap about" id="about"><div><div class="section-label">01 / About</div><h2 class="section-head">Analytical thinking backed by technical experience.</h2><p>I hold a BTech in Computer Science and have practical experience in KPI reporting, data cleaning, dashboard development and database queries. I enjoy exploring why performance changes—not just reporting what happened.</p><p>Across internships in software development, I worked with SQL, PostgreSQL, APIs, application data and cross-functional teams. I bring that technical foundation to business-focused analytics.</p></div><aside class="note"><strong>What I bring</strong>Data validation and reporting · KPI monitoring · SQL analysis · Clear dashboards · Problem-solving · Collaborative delivery</aside></section>
 
 
+
 <section class="skills-section" id="skills">
   <div class="wrap">
 
     <div class="skills-heading">
-      <h2>Skills Acquired</h2>
+      <h2>Skills & Toolkit</h2>
       <div class="heading-line"></div>
     </div>
+
+    <p class="skills-description">
+      Technologies and tools I use for data analysis, visualisation and reporting.
+    </p>
 
     <div class="skills-grid">
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
-           alt="Excel">
+          <img src="https://api.iconify.design/logos/microsoft-excel.svg"
+               alt="Microsoft Excel"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">EX</span>
         </div>
-        <span>Excel</span>
+        <span class="skill-name">Excel</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/powerbi/F2C811"
-           alt="Power BI">
+          <img src="https://api.iconify.design/logos/power-bi.svg"
+               alt="Power BI"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">BI</span>
         </div>
-        <span>Power BI</span>
+        <span class="skill-name">Power BI</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-         <img src="https://cdn.simpleicons.org/tableau/E97627"
-         alt="Tableau">
+          <img src="https://api.iconify.design/logos/tableau.svg"
+               alt="Tableau"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">TB</span>
         </div>
-        <span>Tableau</span>
+        <span class="skill-name">Tableau</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/python/FFFFFF"
-               alt="Python">
+          <img src="https://api.iconify.design/logos/python.svg"
+               alt="Python"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">PY</span>
         </div>
-        <span>Python</span>
+        <span class="skill-name">Python</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/mysql/FFFFFF"
-               alt="MySQL">
+          <img src="https://api.iconify.design/logos/mysql.svg"
+               alt="MySQL"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">SQL</span>
         </div>
-        <span>MySQL</span>
+        <span class="skill-name">MySQL</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/postgresql/FFFFFF"
-               alt="PostgreSQL">
+          <img src="https://api.iconify.design/logos/postgresql.svg"
+               alt="PostgreSQL"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">PG</span>
         </div>
-        <span>PostgreSQL</span>
+        <span class="skill-name">PostgreSQL</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/pandas/FFFFFF"
-               alt="Pandas">
+          <img src="https://api.iconify.design/logos/pandas.svg"
+               alt="Pandas"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">PD</span>
         </div>
-        <span>Pandas</span>
+        <span class="skill-name">Pandas</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/numpy/FFFFFF"
-               alt="NumPy">
+          <img src="https://api.iconify.design/logos/numpy.svg"
+               alt="NumPy"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">NP</span>
         </div>
-        <span>NumPy</span>
+        <span class="skill-name">NumPy</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.simpleicons.org/matplotlib/FFFFFF"
-               alt="Matplotlib">
+          <img src="https://api.iconify.design/logos/matplotlib.svg"
+               alt="Matplotlib"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">MP</span>
         </div>
-        <span>Matplotlib</span>
+        <span class="skill-name">Matplotlib</span>
       </div>
 
       <div class="skill-item">
         <div class="skill-icon">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
-           alt="Matplotlib">
+          <img src="https://api.iconify.design/simple-icons/seaborn.svg?color=%234C72B0"
+               alt="Seaborn"
+               onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
+          <span class="icon-fallback">SN</span>
         </div>
-        <span>Seaborn</span>
+        <span class="skill-name">Seaborn</span>
       </div>
 
     </div>
@@ -333,7 +449,9 @@
 </section>
 
 
-</section>
+
+
+
 <section class="wrap" id="projects"><div class="section-label">03 / Selected work</div><h2 class="section-head">Projects that show how I work</h2><p class="lead">A selection of analytics projects. Detailed case studies, dashboards and repository links can be added as the next step.</p>
   
 <div class="projects">
