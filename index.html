@@ -44,6 +44,7 @@
   gap: 8px;
 }
 
+
 .skill-icon {
   width: 70px;
   height: 70px;
@@ -52,12 +53,20 @@
   align-items: center;
   justify-content: center;
   background: linear-gradient(145deg, #78a9f5, #3479e5);
-  color: white;
-  font-size: 27px;
-  font-weight: 800;
   box-shadow: 0 5px 12px #3479e533;
   transition: transform 0.3s ease;
 }
+
+.skill-icon img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+
+.skill-item:hover .skill-icon {
+  transform: translateY(-5px);
+}
+
 
 .skill-item:hover .skill-icon {
   transform: translateY(-5px);
@@ -225,8 +234,8 @@
 
 <section class="wrap about" id="about"><div><div class="section-label">01 / About</div><h2 class="section-head">Analytical thinking backed by technical experience.</h2><p>I hold a BTech in Computer Science and have practical experience in KPI reporting, data cleaning, dashboard development and database queries. I enjoy exploring why performance changes—not just reporting what happened.</p><p>Across internships in software development, I worked with SQL, PostgreSQL, APIs, application data and cross-functional teams. I bring that technical foundation to business-focused analytics.</p></div><aside class="note"><strong>What I bring</strong>Data validation and reporting · KPI monitoring · SQL analysis · Clear dashboards · Problem-solving · Collaborative delivery</aside></section>
 
-<section class="skills-section" id="skills">
 
+<section class="skills-section" id="skills">
   <div class="wrap">
 
     <div class="skills-heading">
@@ -237,68 +246,89 @@
     <div class="skills-grid">
 
       <div class="skill-item">
-        <div class="skill-icon">X</div>
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/microsoftexcel/FFFFFF"
+               alt="Microsoft Excel">
+        </div>
         <span>Excel</span>
       </div>
 
       <div class="skill-item">
-        <div class="skill-icon">SQL</div>
-        <span>SQL</span>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-icon">PBI</div>
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/powerbi/FFFFFF"
+               alt="Power BI">
+        </div>
         <span>Power BI</span>
       </div>
 
       <div class="skill-item">
-        <div class="skill-icon">T</div>
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/tableau/FFFFFF"
+               alt="Tableau">
+        </div>
         <span>Tableau</span>
       </div>
 
       <div class="skill-item">
-        <div class="skill-icon">Py</div>
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/python/FFFFFF"
+               alt="Python">
+        </div>
         <span>Python</span>
       </div>
 
       <div class="skill-item">
-        <div class="skill-icon">Pd</div>
-        <span>Pandas</span>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-icon">NP</div>
-        <span>NumPy</span>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-icon">M</div>
-        <span>Matplotlib</span>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-icon">S</div>
-        <span>Seaborn</span>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-icon">PG</div>
-        <span>PostgreSQL</span>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-icon">My</div>
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/mysql/FFFFFF"
+               alt="MySQL">
+        </div>
         <span>MySQL</span>
       </div>
 
       <div class="skill-item">
-        <div class="skill-icon">DAX</div>
-        <span>DAX</span>
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/postgresql/FFFFFF"
+               alt="PostgreSQL">
+        </div>
+        <span>PostgreSQL</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/pandas/FFFFFF"
+               alt="Pandas">
+        </div>
+        <span>Pandas</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/numpy/FFFFFF"
+               alt="NumPy">
+        </div>
+        <span>NumPy</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/matplotlib/FFFFFF"
+               alt="Matplotlib">
+        </div>
+        <span>Matplotlib</span>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-icon">
+          <img src="https://cdn.simpleicons.org/seaborn/FFFFFF"
+               alt="Seaborn">
+        </div>
+        <span>Seaborn</span>
       </div>
 
     </div>
-
   </div>
+</section>
+
 
 </section>
 <section class="wrap" id="projects"><div class="section-label">03 / Selected work</div><h2 class="section-head">Projects that show how I work</h2><p class="lead">A selection of analytics projects. Detailed case studies, dashboards and repository links can be added as the next step.</p>
