@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Details | Fathima Nidha</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #26364c;
+}
+
+header {
+  background: #fff;
+  padding: 25px 5%;
+  box-shadow: 0 2px 10px #0000000d;
+}
+
+.header-content {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.back {
+  text-decoration: none;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  padding: 10px 15px;
+  color: #174b9b;
+  font-size: 20px;
+}
+
+h1 {
+  color: #174b9b;
+  font-size: 28px;
+  margin: 0;
+}
+
+.date {
+  color: #667085;
+  margin-top: 8px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 30px;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #667085;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  color: #174b9b;
+  background: #e8effc;
+}
+
+.content {
+  min-width: 0;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px #0000000a;
+  line-height: 1.8;
+}
+
+.card h2 {
+  color: #174b9b;
+  margin-top: 0;
+  font-size: 23px;
+}
+
+.card p {
+  color: #596579;
+}
+
+.card strong {
+  color: #384458;
+}
+
+@media(max-width:700px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-content">
+    <a href="index.html#projects" class="back">‹</a>
+    <div>
+      <h1 id="project-title">Project Details</h1>
+      <div class="date" id="project-date">Portfolio Project</div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <nav class="sidebar">
+    <a href="#overview" class="active">Overview</a>
+    <a href="#extended">Extended Overview</a>
+  </nav>
+
+  <main class="content">
+
+    <section class="card" id="overview">
+      <h2>Overview</h2>
+      <div id="overview-content"></div>
+    </section>
+
+    <section class="card" id="extended">
+      <h2>Extended Overview</h2>
+      <div id="extended-content"></div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+const projects = {
+
+  "supply-chain": {
+    title: "Supply Chain Analysis",
+    date: "Tableau · Operations Analytics",
+
+    overview: `
+      <p><strong>Objective:</strong> Analyse supply chain
+      performance and identify operational inefficiencies.</p>
+
+      <p><strong>Data Analysis:</strong> Examined shipping
+      performance, returns, customer activity and regional trends.</p>
+
+      <p><strong>Visualization:</strong> Created interactive
+      Tableau dashboards to monitor operational KPIs.</p>
+
+      <p><strong>Deliverable:</strong> A dashboard for tracking
+      supply chain performance and identifying potential bottlenecks.</p>
+    `,
+
+    extended: `
+      <p><strong>Operational Analysis:</strong> Examined shipping
+      performance, returns and regional performance.</p>
+
+      <p><strong>KPI Monitoring:</strong> Tracked return rate,
+      order-to-ship time and regional performance.</p>
+
+      <p><strong>Dashboard Development:</strong> Used Tableau
+      visualisations to present operational trends and support
+      performance monitoring.</p>
+
+      <p><strong>Final Outcome:</strong> An interactive dashboard
+      that helps users investigate operational performance
+      and identify areas for improvement.</p>
+    `
+  },
+
+  "credit-card": {
+    title: "Credit Card Customer Analysis",
+    date: "Power BI · Customer Analytics",
+
+    overview: `
+      <p><strong>Objective:</strong> Analyse credit card customer
+      demographics and transaction performance.</p>
+
+      <p><strong>Data Analysis:</strong> Examined customer,
+      revenue, transaction and spending-category data.</p>
+
+      <p><strong>Visualization:</strong> Created interactive
+      Power BI dashboards using DAX measures and slicers.</p>
+
+      <p><strong>Deliverable:</strong> A dashboard for monitoring
+      customer behaviour and financial performance.</p>
+    `,
+
+    extended: `
+      <p><strong>Customer Analysis:</strong> Analysed customer
+      demographics including age, income, education, marital
+      status and state.</p>
+
+      <p><strong>Transaction Analysis:</strong> Examined revenue,
+      interest earned, transaction amounts, transaction counts
+      and spending categories.</p>
+
+      <p><strong>Dashboard Development:</strong> Created KPI cards,
+      dynamic slicers, DAX measures and Top 5 state comparisons.</p>
+
+      <p><strong>Final Outcome:</strong> An interactive Power BI
+      dashboard that supports customer and transaction analysis.</p>
+    `
+  },
+
+  "coca-cola": {
+    title: "Coca-Cola Sales Analysis",
+    date: "Excel · Commercial Analytics",
+
+    overview: `
+      <p><strong>Objective:</strong> Analyse sales performance
+      across retailers and regions.</p>
+
+      <p><strong>Data Analysis:</strong> Examined sales,
+      units sold, operating margin and price per unit.</p>
+
+      <p><strong>Visualization:</strong> Developed Excel dashboards
+      using Pivot Tables, charts, slicers and heatmaps.</p>
+
+      <p><strong>Deliverable:</strong> An interactive sales
+      dashboard to monitor commercial performance.</p>
+    `,
+
+    extended: `
+      <p><strong>Data Cleaning:</strong> Prepared the sales dataset
+      by checking column headers and data types.</p>
+
+      <p><strong>Sales Analysis:</strong> Analysed retailer,
+      regional and product performance.</p>
+
+      <p><strong>Dashboard Development:</strong> Used Pivot Tables,
+      charts, slicers and heatmaps to explore sales trends
+      and profitability.</p>
+
+      <p><strong>Final Outcome:</strong> An Excel dashboard
+      that makes sales performance and regional comparisons
+      easier to understand.</p>
+    `
+  }
+
+};
+
+const params = new URLSearchParams(window.location.search);
+const projectId = params.get("project");
+const project = projects[projectId];
+
+if (project) {
+  document.getElementById("project-title").textContent =
+    project.title;
+
+  document.getElementById("project-date").textContent =
+    project.date;
+
+  document.getElementById("overview-content").innerHTML =
+    project.overview;
+
+  document.getElementById("extended-content").innerHTML =
+    project.extended;
+} else {
+  document.getElementById("project-title").textContent =
+    "Project Not Found";
+
+  document.getElementById("overview-content").textContent =
+    "Please return to the projects page and select a valid project.";
+  document.getElementById("extended-content").style.display = "none";
+}
+</script>
+
+</body>
+</html>
